@@ -1,0 +1,1 @@
+var e=`/llmtechsite/assets/megatron-paper-figure-4.BkPNL75N.png`;export{e as t};

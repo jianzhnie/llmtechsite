@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title desc">
+  <title id="title">保存全部内部激活与阶段边界检查点的对照</title>
+  <desc id="desc">上半部分保存阶段输入与各层激活，下半部分保存阶段输入并在反向时重新生成内部激活。此图是状态保留示意，不是执行时间线。</desc>
+  <defs>
+    </defs>
+  <rect width="1120" height="510" rx="16" fill="#fff" />
+  <text x="36" y="42" class="heading" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="23" font-weight="600">一段模型内部的激活：哪些需要一直保留？</text>
+  <text x="36" y="77" class="note" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#475569" font-size="19">比较同一微批次的状态；不表示 GPU 时间槽，也未包含参数、优化器和通信缓冲区。</text>
+  <text x="36" y="131" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">直接保存</text>
+  <g transform="translate(210 103)">
+    <rect width="156" height="56" rx="8" class="stored" fill="#dbeafe" stroke="#2563eb" stroke-width="2" /><text x="78" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">阶段输入 x</text>
+    <path d="M164 28H210" class="arrow" stroke="#475569" stroke-width="2" fill="none" />
+    <rect x="228" width="156" height="56" rx="8" class="stored" fill="#dbeafe" stroke="#2563eb" stroke-width="2" /><text x="306" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">内部激活 z₁</text>
+    <path d="M392 28H438" class="arrow" stroke="#475569" stroke-width="2" fill="none" />
+    <rect x="456" width="156" height="56" rx="8" class="stored" fill="#dbeafe" stroke="#2563eb" stroke-width="2" /><text x="534" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">内部激活 z₂</text>
+    <path d="M620 28H666" class="arrow" stroke="#475569" stroke-width="2" fill="none" />
+    <rect x="684" width="156" height="56" rx="8" class="stored" fill="#dbeafe" stroke="#2563eb" stroke-width="2" /><text x="762" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">后续内部激活</text>
+  <polygon points="208,23 216,28 208,33" fill="#475569" /><polygon points="436,23 444,28 436,33" fill="#475569" /><polygon points="664,23 672,28 664,33" fill="#475569" /></g>
+  <text x="210" y="191" class="note" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#475569" font-size="19">蓝色：保留到相应反向任务使用之后。</text>
+  <path d="M36 222H1084" stroke="#e2e8f0" stroke-width="2" />
+  <text x="36" y="280" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">阶段级检查点</text>
+  <g transform="translate(210 252)">
+    <rect width="156" height="56" rx="8" class="checkpoint" fill="#dcfce7" stroke="#15803d" stroke-width="2" /><text x="78" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">保存阶段输入 x</text>
+    <path d="M164 28H210" class="arrow" stroke="#475569" stroke-width="2" fill="none" />
+    <rect x="228" width="156" height="56" rx="8" class="released" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4" /><text x="306" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">内部激活 z₁</text>
+    <path d="M392 28H438" class="arrow" stroke="#475569" stroke-width="2" fill="none" />
+    <rect x="456" width="156" height="56" rx="8" class="released" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4" /><text x="534" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">内部激活 z₂</text>
+    <path d="M620 28H666" class="arrow" stroke="#475569" stroke-width="2" fill="none" />
+    <rect x="684" width="156" height="56" rx="8" class="released" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4" /><text x="762" y="35" text-anchor="middle" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">后续内部激活</text>
+  <polygon points="208,23 216,28 208,33" fill="#475569" /><polygon points="436,23 444,28 436,33" fill="#475569" /><polygon points="664,23 672,28 664,33" fill="#475569" /></g>
+  <text x="210" y="341" class="note" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#475569" font-size="19">绿色：保留检查点。虚线：前向使用后可释放，反向需要时重新生成。</text>
+  <rect x="36" y="375" width="1048" height="97" rx="12" fill="#f1f5f9" />
+  <text x="58" y="408" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">反向需要内部激活时：</text>
+  <text x="58" y="443" class="label" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#0f172a" font-size="20">取出保存的输入 → 重算本段前向 → 临时生成内部激活 → 计算梯度并释放</text>
+</svg>
