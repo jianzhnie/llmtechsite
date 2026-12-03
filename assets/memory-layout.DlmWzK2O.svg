@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">HCCL 对称内存的跨 rank 虚拟地址布局</title>
+  <desc id="desc">三个 rank 使用一致的虚拟地址布局，各 rank 的物理内存映射到窗口内的对应区域。</desc>
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif; fill: #172033; }
+      .title { font-size: 27px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #667085; }
+      .rank { font-size: 20px; font-weight: 700; text-anchor: middle; }
+      .column { font-size: 14px; fill: #667085; text-anchor: middle; }
+      .segment { font-size: 14px; font-weight: 600; text-anchor: middle; }
+      .small { font-size: 13px; fill: #667085; }
+      .cell { stroke-width: 1.2; }
+      .map { fill: none; stroke: #98a2b3; stroke-width: 1.2; stroke-dasharray: 5 5; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#98a2b3"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="650" fill="#ffffff"/>
+  <text class="title" x="45" y="48">跨 rank 的对称虚拟地址布局</text>
+  <text class="subtitle" x="45" y="77">各 rank 使用相同的地址窗口布局；颜色表示窗口内属于不同 rank 的区域</text>
+
+  <rect x="45" y="105" width="260" height="34" rx="8" fill="#f4f1ff"/>
+  <text class="small" x="60" y="128">虚拟地址窗口：每个 rank 大小为 H，总计 V = H × R</text>
+
+  <g transform="translate(180 0)">
+    <text class="rank" x="90" y="155">rank 0</text>
+    <text class="column" x="20" y="183">虚拟地址</text>
+    <text class="column" x="125" y="183">物理地址</text>
+    <rect class="cell" x="0" y="200" width="55" height="90" fill="#dcd6f7" stroke="#9e92cf"/>
+    <rect class="cell" x="0" y="290" width="55" height="90" fill="#cfe9f7" stroke="#78afd0"/>
+    <rect class="cell" x="0" y="380" width="55" height="90" fill="#f9e2ad" stroke="#d3a94f"/>
+    <rect class="cell" x="110" y="200" width="55" height="90" fill="#dcd6f7" stroke="#9e92cf"/>
+    <rect class="cell" x="110" y="290" width="55" height="90" fill="#f2f4f7" stroke="#c8cfda"/>
+    <rect class="cell" x="110" y="380" width="55" height="90" fill="#f2f4f7" stroke="#c8cfda"/>
+    <text class="segment" x="27.5" y="251">rank 0</text>
+    <text class="segment" x="27.5" y="341">rank 1</text>
+    <text class="segment" x="27.5" y="431">rank 2</text>
+    <text class="segment" x="137.5" y="251">本地段</text>
+  </g>
+
+  <g transform="translate(510 0)">
+    <text class="rank" x="90" y="155">rank 1</text>
+    <text class="column" x="20" y="183">虚拟地址</text>
+    <text class="column" x="125" y="183">物理地址</text>
+    <rect class="cell" x="0" y="200" width="55" height="90" fill="#dcd6f7" stroke="#9e92cf"/>
+    <rect class="cell" x="0" y="290" width="55" height="90" fill="#cfe9f7" stroke="#78afd0"/>
+    <rect class="cell" x="0" y="380" width="55" height="90" fill="#f9e2ad" stroke="#d3a94f"/>
+    <rect class="cell" x="110" y="200" width="55" height="90" fill="#f2f4f7" stroke="#c8cfda"/>
+    <rect class="cell" x="110" y="290" width="55" height="90" fill="#cfe9f7" stroke="#78afd0"/>
+    <rect class="cell" x="110" y="380" width="55" height="90" fill="#f2f4f7" stroke="#c8cfda"/>
+    <text class="segment" x="27.5" y="251">rank 0</text>
+    <text class="segment" x="27.5" y="341">rank 1</text>
+    <text class="segment" x="27.5" y="431">rank 2</text>
+    <text class="segment" x="137.5" y="341">本地段</text>
+  </g>
+
+  <g transform="translate(840 0)">
+    <text class="rank" x="90" y="155">rank 2</text>
+    <text class="column" x="20" y="183">虚拟地址</text>
+    <text class="column" x="125" y="183">物理地址</text>
+    <rect class="cell" x="0" y="200" width="55" height="90" fill="#dcd6f7" stroke="#9e92cf"/>
+    <rect class="cell" x="0" y="290" width="55" height="90" fill="#cfe9f7" stroke="#78afd0"/>
+    <rect class="cell" x="0" y="380" width="55" height="90" fill="#f9e2ad" stroke="#d3a94f"/>
+    <rect class="cell" x="110" y="200" width="55" height="90" fill="#f2f4f7" stroke="#c8cfda"/>
+    <rect class="cell" x="110" y="290" width="55" height="90" fill="#f2f4f7" stroke="#c8cfda"/>
+    <rect class="cell" x="110" y="380" width="55" height="90" fill="#f9e2ad" stroke="#d3a94f"/>
+    <text class="segment" x="27.5" y="251">rank 0</text>
+    <text class="segment" x="27.5" y="341">rank 1</text>
+    <text class="segment" x="27.5" y="431">rank 2</text>
+    <text class="segment" x="137.5" y="431">本地段</text>
+  </g>
+
+  <path class="map" d="M317 245 C370 245 370 245 232 245"/>
+  <path class="map" d="M647 335 C500 335 420 335 232 335"/>
+  <path class="map" d="M977 425 C660 425 520 425 232 425"/>
+
+  <rect x="70" y="515" width="1060" height="92" rx="12" fill="#f7f9fc"/>
+  <circle cx="100" cy="546" r="7" fill="#9e92cf"/>
+  <text class="small" x="120" y="551">通信库根据目标 rank 和窗口内偏移访问已注册内存。</text>
+  <circle cx="100" cy="578" r="7" fill="#78afd0"/>
+  <text class="small" x="120" y="583">为便于阅读，仅画出各物理段到 rank 0 窗口的映射；其他 rank 使用相同布局。</text>
+</svg>
