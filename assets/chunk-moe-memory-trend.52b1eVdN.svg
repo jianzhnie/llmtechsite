@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">原始配置与四个 Chunk 配置的专家激活显存趋势</title>
+  <desc id="desc">根据原始 profiling 图重绘趋势。四个 Chunk 的显存尖刺低于原始配置，原文实测峰值降低百分之五十。</desc>
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif; fill: #172033; }
+      .title { font-size: 27px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #667085; }
+      .panel-title { font-size: 19px; font-weight: 600; fill: #ffffff; }
+      .panel-sub { font-size: 14px; fill: #b9c6d9; }
+      .small { font-size: 14px; fill: #667085; }
+      .spike-original { fill: none; stroke: #f0b45b; stroke-width: 2; }
+      .spike-chunk { fill: none; stroke: #73c6a0; stroke-width: 2; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#526ed3"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="650" fill="#ffffff"/>
+  <text class="title" x="45" y="50">专家激活显存时间线趋势</text>
+  <text class="subtitle" x="45" y="79">根据原始 profiling 图重绘，曲线仅用于呈现相对趋势，不是原始采样数据</text>
+
+  <rect x="45" y="110" width="1110" height="205" rx="12" fill="#172334"/>
+  <text class="panel-title" x="70" y="145">原始配置</text>
+  <text class="panel-sub" x="70" y="168">未启用 Chunk MoE</text>
+  <text class="panel-sub" x="1000" y="145">显存峰值较高</text>
+
+  <path d="M70 280 L110 272 L150 274 L190 265 L230 270 L270 258 L310 262 L350 250 L390 252 L430 238 L470 242 L510 228 L550 232 L590 218 L630 222 L670 208 L710 212 L750 198 L790 202 L830 188 L870 192 L910 178 L950 182 L990 168 L1030 172 L1070 158 L1125 150 L1125 300 L70 300 Z" fill="#456da8" opacity="0.32"/>
+  <path d="M70 291 L110 287 L150 289 L190 282 L230 286 L270 278 L310 281 L350 273 L390 276 L430 266 L470 270 L510 260 L550 264 L590 254 L630 258 L670 248 L710 252 L750 242 L790 246 L830 236 L870 240 L910 230 L950 234 L990 224 L1030 228 L1070 218 L1125 210" fill="none" stroke="#7ea4d8" stroke-width="3"/>
+  <path class="spike-original" d="M110 286 L110 250 M140 285 L140 238 M170 284 L170 246 M200 283 L200 228 M230 282 L230 245 M260 280 L260 224 M290 279 L290 240 M320 277 L320 218 M350 276 L350 235 M380 274 L380 210 M410 272 L410 230 M440 270 L440 205 M470 268 L470 225 M500 266 L500 198 M530 264 L530 218 M560 262 L560 190 M590 260 L590 214 M620 258 L620 185 M650 256 L650 210 M680 254 L680 180 M710 252 L710 205 M740 250 L740 175 M770 248 L770 200 M800 246 L800 170 M830 244 L830 195 M860 242 L860 165 M890 240 L890 190 M920 238 L920 160 M950 236 L950 185 M980 234 L980 155 M1010 232 L1010 180 M1040 230 L1040 150 M1070 228 L1070 175 M1100 226 L1100 145"/>
+
+  <rect x="45" y="390" width="1110" height="205" rx="12" fill="#172334"/>
+  <text class="panel-title" x="70" y="425">Chunk MoE</text>
+  <text class="panel-sub" x="70" y="448">moe_num_chunks = 4</text>
+  <text class="panel-sub" x="970" y="425">显存尖刺明显降低</text>
+
+  <path d="M70 560 L110 552 L150 554 L190 545 L230 550 L270 538 L310 542 L350 530 L390 532 L430 518 L470 522 L510 508 L550 512 L590 498 L630 502 L670 488 L710 492 L750 478 L790 482 L830 468 L870 472 L910 458 L950 462 L990 448 L1030 452 L1070 438 L1125 430 L1125 580 L70 580 Z" fill="#3b9478" opacity="0.30"/>
+  <path d="M70 571 L110 567 L150 569 L190 562 L230 566 L270 558 L310 561 L350 553 L390 556 L430 546 L470 550 L510 540 L550 544 L590 534 L630 538 L670 528 L710 532 L750 522 L790 526 L830 516 L870 520 L910 510 L950 514 L990 504 L1030 508 L1070 498 L1125 490" fill="none" stroke="#73c6a0" stroke-width="3"/>
+  <path class="spike-chunk" d="M110 566 L110 548 M140 565 L140 542 M170 564 L170 546 M200 563 L200 537 M230 562 L230 545 M260 560 L260 535 M290 559 L290 543 M320 557 L320 532 M350 556 L350 540 M380 554 L380 528 M410 552 L410 538 M440 550 L440 525 M470 548 L470 535 M500 566 L500 545 M530 564 L530 542 M560 562 L560 538 M590 560 L590 540 M620 558 L620 535 M650 556 L650 538 M680 554 L680 533 M710 552 L710 535 M740 550 L740 530 M770 548 L770 533 M800 566 L800 548 M830 564 L830 540 M860 562 L860 535 M890 560 L890 538 M920 558 L920 533 M950 556 L950 535 M980 554 L980 530 M1010 552 L1010 533 M1040 550 L1040 528 M1070 548 L1070 530 M1100 546 L1100 525"/>
+
+  <line x1="600" y1="325" x2="600" y2="375" stroke="#526ed3" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="655" y="329" width="300" height="40" rx="20" fill="#eef1ff"/>
+  <text x="805" y="355" text-anchor="middle" font-size="16" font-weight="600" fill="#526ed3">专家激活峰值降低 50%（原文实测）</text>
+  <text class="small" x="45" y="628">说明：50% 为原文实验结果；本图只重绘显存曲线的相对形态。</text>
+</svg>
