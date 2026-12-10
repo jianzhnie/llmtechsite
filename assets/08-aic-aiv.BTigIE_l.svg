@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="40" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#0f172a">昇腾 AIC / AIV 协同任务模型</text>
+<text x="36" y="66" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#475569">逻辑分工；通信引擎、核数、存储一致性以目标型号及后端契约为准</text>
+<rect x="40" y="90" width="440" height="250" rx="8" fill="#b45309" fill-opacity="0.04" stroke="#b45309"/>
+<text x="260" y="118" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#0f172a">AIV Workers</text>
+<rect x="60" y="130" width="400" height="32" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="260.0" y="152.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Token Dispatch</text>
+<rect x="60" y="169" width="400" height="32" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="260.0" y="191.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Weight Copy</text>
+<rect x="60" y="208" width="400" height="32" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="260.0" y="230.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">SwiGLU</text>
+<rect x="60" y="247" width="400" height="32" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="260.0" y="269.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Combine</text>
+<rect x="60" y="286" width="400" height="32" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="260.0" y="308.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Gradient Reduce</text>
+<rect x="520" y="90" width="440" height="250" rx="8" fill="#2563eb" fill-opacity="0.04" stroke="#2563eb"/>
+<text x="740" y="118" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#0f172a">AIC Workers</text>
+<rect x="540" y="130" width="400" height="32" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="740.0" y="152.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Native FC1</text>
+<rect x="540" y="169" width="400" height="32" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="740.0" y="191.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Native FC2</text>
+<rect x="540" y="208" width="400" height="32" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="740.0" y="230.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Foreign FC1</text>
+<rect x="540" y="247" width="400" height="32" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="740.0" y="269.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Foreign FC2</text>
+<rect x="540" y="286" width="400" height="32" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="740.0" y="308.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Dgrad / Wgrad</text>
+<path d="M260 340 L260 361" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<path d="M740 340 L740 361" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)" />
+<rect x="40" y="363" width="920" height="44" rx="8" fill="#0f766e" fill-opacity="0.08" stroke="#0f766e"/>
+<text x="500.0" y="391.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">Ready Queue / Event / Dependency Counter</text>
+<text x="500" y="435" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#475569">Symmetric Memory / Local GM / Foreign Slots</text>
+</svg>

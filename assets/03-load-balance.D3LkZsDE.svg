@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="40" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#0f172a">动态专家复制：逻辑专家不变</text>
+<text x="36" y="66" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#475569">4 Rank、100 条 Route；理想化例子，不计复制成本</text>
+<text x="40" y="100" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">固定部署：70 / 10 / 10 / 10</text>
+<rect x="40" y="116" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="147.5" y="141" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 0</text>
+<rect x="50" y="151" width="195" height="30" rx="8" fill="#b91c1c" fill-opacity="0.08" stroke="#b91c1c"/>
+<text x="147.5" y="172.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E0: 70</text>
+<text x="147.5" y="211" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">Total 70</text>
+<rect x="275" y="116" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="382.5" y="141" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 1</text>
+<rect x="285" y="151" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="382.5" y="172.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E1: 10</text>
+<text x="382.5" y="211" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">Total 10</text>
+<rect x="510" y="116" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="617.5" y="141" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 2</text>
+<rect x="520" y="151" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="617.5" y="172.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E2: 10</text>
+<text x="617.5" y="211" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">Total 10</text>
+<rect x="745" y="116" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="852.5" y="141" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 3</text>
+<rect x="755" y="151" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="852.5" y="172.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E3: 10</text>
+<text x="852.5" y="211" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">Total 10</text>
+<text x="40" y="260" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">动态分担：25 / 25 / 25 / 25</text>
+<rect x="40" y="276" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="147.5" y="301" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 0</text>
+<rect x="50" y="311" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="147.5" y="332.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E0: 25</text>
+<text x="147.5" y="371" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">Total 25</text>
+<rect x="275" y="276" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="382.5" y="301" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 1</text>
+<rect x="285" y="311" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="382.5" y="332.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E1: 10</text>
+<rect x="285" y="348" width="195" height="30" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="382.5" y="369.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E0 副本: +15</text>
+<rect x="510" y="276" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="617.5" y="301" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 2</text>
+<rect x="520" y="311" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="617.5" y="332.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E2: 10</text>
+<rect x="520" y="348" width="195" height="30" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="617.5" y="369.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E0 副本: +15</text>
+<rect x="745" y="276" width="215" height="119" rx="8" fill="#475569" fill-opacity="0.08" stroke="#475569"/>
+<text x="852.5" y="301" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">NPU 3</text>
+<rect x="755" y="311" width="195" height="30" rx="8" fill="#2563eb" fill-opacity="0.08" stroke="#2563eb"/>
+<text x="852.5" y="332.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E3: 10</text>
+<rect x="755" y="348" width="195" height="30" rx="8" fill="#b45309" fill-opacity="0.08" stroke="#b45309"/>
+<text x="852.5" y="369.0" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="700" fill="#0f172a">E0 副本: +15</text>
+</svg>

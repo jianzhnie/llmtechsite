@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="375" viewBox="0 0 1000 375"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="36" y="40" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Native-first：权重复制与计算重叠</text>
+<text x="36" y="66" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#475569">理想时间单位；Foreign 任务必须等待权重与 Token 同时就绪</text>
+<text x="35" y="90" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">串行复制后计算</text>
+<text x="40" y="131" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">通信</text>
+<text x="40" y="172" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">AIC</text>
+<rect x="150" y="110" width="240" height="29" rx="8" fill="#b45309" fill-opacity="0.85" stroke="none"/>
+<text x="270" y="130" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="white">Weight Copy</text>
+<rect x="390" y="151" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="418.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N0</text>
+<rect x="450" y="151" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="478.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N1</text>
+<rect x="510" y="151" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="538.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N2</text>
+<rect x="570" y="151" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="598.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N3</text>
+<rect x="630" y="151" width="57" height="29" rx="3" fill="#0f766e" fill-opacity="0.85" stroke="none"/>
+<text x="658.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">F0</text>
+<rect x="690" y="151" width="57" height="29" rx="3" fill="#0f766e" fill-opacity="0.85" stroke="none"/>
+<text x="718.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">F1</text>
+<rect x="750" y="151" width="57" height="29" rx="3" fill="#0f766e" fill-opacity="0.85" stroke="none"/>
+<text x="778.5" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">F2</text>
+<text x="35" y="225" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0f172a">本地优先、就绪后执行副本</text>
+<text x="40" y="266" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">通信</text>
+<text x="40" y="307" text-anchor="start" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#0f172a">AIC</text>
+<rect x="150" y="245" width="240" height="29" rx="8" fill="#b45309" fill-opacity="0.85" stroke="none"/>
+<text x="270" y="265" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="white">Weight Copy</text>
+<rect x="150" y="286" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="178.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N0</text>
+<rect x="210" y="286" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="238.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N1</text>
+<rect x="270" y="286" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="298.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N2</text>
+<rect x="270" y="286" width="57" height="29" rx="3" fill="#2563eb" fill-opacity="0.85" stroke="none"/>
+<text x="358.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">N3</text>
+<rect x="390" y="286" width="57" height="29" rx="3" fill="#0f766e" fill-opacity="0.85" stroke="none"/>
+<text x="418.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">F0</text>
+<rect x="450" y="286" width="57" height="29" rx="3" fill="#0f766e" fill-opacity="0.85" stroke="none"/>
+<text x="478.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">F1</text>
+<rect x="510" y="286" width="57" height="29" rx="3" fill="#0f766e" fill-opacity="0.85" stroke="none"/>
+<text x="538.5" y="306" text-anchor="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="white">F2</text>
+</svg>
