@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="568.375" viewBox="0 0 1000 568.375" role="img"><title>代码与 AI Infra 能力对比</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="568.375" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="567.375" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">代码与 AI Infra 能力对比</text>
+<rect x="17" y="55.59375" width="9" height="9" rx="6" fill="rgb(22, 133, 119)"/>
+<text x="30" y="65" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">M4</text>
+<rect x="57.453125" y="55.59375" width="9" height="9" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="70.453125" y="65" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Kimi K3.1 Pro</text>
+<rect x="164.046875" y="55.59375" width="9" height="9" rx="6" fill="rgb(135, 147, 163)"/>
+<text x="177.046875" y="65" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">DeepSeek V4.1 Flash</text>
+<rect x="321.25" y="55.59375" width="9" height="9" rx="6" fill="rgb(149, 101, 187)"/>
+<text x="334.25" y="65" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Claude Opus 5.5</text>
+<text x="17" y="95.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">SWE-Marathon</text>
+<rect x="17" y="107.1875" width="406.546875" height="16" rx="6" fill="rgb(22, 133, 119)"/>
+<text x="959.640625" y="119.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">44.0</text>
+<rect x="17" y="127.1875" width="362.203125" height="16" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="959.640625" y="139.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">39.2</text>
+<rect x="17" y="147.1875" width="269.796875" height="16" rx="6" fill="rgb(135, 147, 163)"/>
+<text x="959.640625" y="159.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">29.2</text>
+<rect x="17" y="167.1875" width="669.890625" height="16" rx="6" fill="rgb(149, 101, 187)"/>
+<text x="959.640625" y="179.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">72.5</text>
+<text x="17" y="209.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">ProgramBench</text>
+<rect x="17" y="221.1875" width="369.59375" height="16" rx="6" fill="rgb(22, 133, 119)"/>
+<text x="959.640625" y="233.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">40.0</text>
+<rect x="17" y="241.1875" width="291.046875" height="16" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="959.640625" y="253.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">31.5</text>
+<rect x="17" y="261.1875" width="268.875" height="16" rx="6" fill="rgb(135, 147, 163)"/>
+<text x="959.640625" y="273.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">29.1</text>
+<rect x="17" y="281.1875" width="600.59375" height="16" rx="6" fill="rgb(149, 101, 187)"/>
+<text x="959.640625" y="293.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">65.0</text>
+<text x="17" y="323.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">FrontierCS 2</text>
+<rect x="17" y="335.1875" width="430.578125" height="16" rx="6" fill="rgb(22, 133, 119)"/>
+<text x="959.640625" y="347.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">46.6</text>
+<rect x="17" y="355.1875" width="295.671875" height="16" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="959.640625" y="367.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">32.0</text>
+<rect x="17" y="375.1875" width="241.15625" height="16" rx="6" fill="rgb(135, 147, 163)"/>
+<text x="959.640625" y="387.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">26.1</text>
+<rect x="17" y="395.1875" width="489.71875" height="16" rx="6" fill="rgb(149, 101, 187)"/>
+<text x="959.640625" y="407.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">53.0</text>
+<text x="17" y="437.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">RSI-Infra Bench</text>
+<rect x="17" y="449.1875" width="207.890625" height="16" rx="6" fill="rgb(22, 133, 119)"/>
+<text x="959.640625" y="461.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">22.5</text>
+<rect x="17" y="469.1875" width="92.390625" height="16" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="959.640625" y="481.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">10.0</text>
+<rect x="17" y="489.1875" width="131.203125" height="16" rx="6" fill="rgb(135, 147, 163)"/>
+<text x="959.640625" y="501.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">14.2</text>
+<rect x="17" y="509.1875" width="369.59375" height="16" rx="6" fill="rgb(149, 101, 187)"/>
+<text x="959.640625" y="521.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">40.0</text>
+<text x="17" y="547.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">官方报告中的测试结果，不代表独立复测；不同 Agent Harness、推理预算可能影响成绩。</text></svg>

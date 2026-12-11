@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="401.5625" viewBox="0 0 1000 401.5625" role="img"><title>模型性能指标</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="401.5625" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="400.5625" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="31" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">单用户输出速度</text>
+<text x="17" y="59.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="24px" font-weight="600" font-style="normal" xml:space="preserve">100</text>
+<text x="17" y="97.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Tokens/s/user</text>
+<text x="506" y="31" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">单芯片总吞吐</text>
+<text x="506" y="59.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="24px" font-weight="600" font-style="normal" xml:space="preserve">1,589</text>
+<text x="506" y="97.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Tokens/s/chip</text>
+<rect x="17" y="113.375" width="966" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<text x="17" y="160.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">Ascend 950DT 相对 NVIDIA GB300 的硬件指标</text>
+<text x="17" y="198.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">HBM 容量</text>
+<text x="950.96875" y="198.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">50</text>
+<text x="968.765625" y="198.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">%</text>
+<rect x="17" y="210.375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="210.375" width="483" height="20" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="260.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">HBM 带宽</text>
+<text x="950.96875" y="260.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">50</text>
+<text x="968.765625" y="260.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">%</text>
+<rect x="17" y="272.375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="272.375" width="483" height="20" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="322.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">FP4 峰值算力</text>
+<text x="950.96875" y="322.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">13</text>
+<text x="968.765625" y="322.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">%</text>
+<rect x="17" y="334.375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="334.375" width="125.578125" height="20" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="380.375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">GB300 = 100%；数据来自 M4 技术报告 Figure 1，而非独立硬件测试。</text></svg>

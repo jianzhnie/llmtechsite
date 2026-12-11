@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="563.5625" viewBox="0 0 1000 563.5625" role="img"><title>DSpark 草稿接受率模拟</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="563.5625" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="562.5625" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">DSpark 草稿接受率模拟</text>
+<text x="17" y="69" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">调整每个位置的条件接受概率，观察连续接受多个草稿 Token 的概率。</text>
+<text x="17" y="102.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">t</text>
+<text x="20.890625" y="102.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">1</text>
+<rect x="873.921875" y="87.1875" width="20" height="20" rx="999" fill="rgb(255, 255, 255)"/>
+<rect x="874.421875" y="87.6875" width="19" height="19" rx="999" fill="none" stroke="rgba(0, 0, 0, 0.1)" stroke-width="1"/>
+<text x="946" y="102.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">95</text>
+<text x="961.578125" y="102.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="138.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">t</text>
+<text x="20.890625" y="138.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">2</text>
+<rect x="829.859375" y="123.1875" width="20" height="20" rx="999" fill="rgb(255, 255, 255)"/>
+<rect x="830.359375" y="123.6875" width="19" height="19" rx="999" fill="none" stroke="rgba(0, 0, 0, 0.1)" stroke-width="1"/>
+<text x="946" y="138.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">90</text>
+<text x="961.578125" y="138.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="174.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">t</text>
+<text x="20.890625" y="174.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">3</text>
+<rect x="785.796875" y="159.1875" width="20" height="20" rx="999" fill="rgb(255, 255, 255)"/>
+<rect x="786.296875" y="159.6875" width="19" height="19" rx="999" fill="none" stroke="rgba(0, 0, 0, 0.1)" stroke-width="1"/>
+<text x="946" y="174.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">85</text>
+<text x="961.578125" y="174.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="210.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">t</text>
+<text x="20.890625" y="210.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">4</text>
+<rect x="565.46875" y="195.1875" width="20" height="20" rx="999" fill="rgb(255, 255, 255)"/>
+<rect x="565.96875" y="195.6875" width="19" height="19" rx="999" fill="none" stroke="rgba(0, 0, 0, 0.1)" stroke-width="1"/>
+<text x="946" y="210.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">60</text>
+<text x="961.578125" y="210.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="246.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">t</text>
+<text x="20.890625" y="246.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">5</text>
+<rect x="389.203125" y="231.1875" width="20" height="20" rx="999" fill="rgb(255, 255, 255)"/>
+<rect x="389.703125" y="231.6875" width="19" height="19" rx="999" fill="none" stroke="rgba(0, 0, 0, 0.1)" stroke-width="1"/>
+<text x="946" y="246.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">40</text>
+<text x="961.578125" y="246.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">%</text>
+<rect x="17" y="265.1875" width="966" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<text x="17" y="308.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">连续接受前 K 个草稿的概率</text>
+<text x="17" y="339.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">前 </text>
+<text x="35.171875" y="339.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">1</text>
+<text x="42.96875" y="339.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve"> 个</text>
+<rect x="69.140625" y="331.875" width="862.859375" height="5" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="69.140625" y="331.875" width="819.703125" height="5" rx="6" fill="rgb(41, 153, 109)"/>
+<text x="943.296875" y="339.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">95.0</text>
+<text x="970.546875" y="339.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="371.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">前 </text>
+<text x="35.171875" y="371.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">2</text>
+<text x="42.96875" y="371.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve"> 个</text>
+<rect x="69.140625" y="363.875" width="862.859375" height="5" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="69.140625" y="363.875" width="737.734375" height="5" rx="6" fill="rgb(41, 153, 109)"/>
+<text x="943.296875" y="371.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">85.5</text>
+<text x="970.546875" y="371.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="403.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">前 </text>
+<text x="35.171875" y="403.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">3</text>
+<text x="42.96875" y="403.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve"> 个</text>
+<rect x="69.140625" y="395.875" width="862.859375" height="5" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="69.140625" y="395.875" width="627.078125" height="5" rx="6" fill="rgb(41, 153, 109)"/>
+<text x="943.296875" y="403.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">72.7</text>
+<text x="970.546875" y="403.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="435.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">前 </text>
+<text x="35.171875" y="435.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">4</text>
+<text x="42.96875" y="435.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve"> 个</text>
+<rect x="69.140625" y="427.875" width="862.859375" height="5" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="69.140625" y="427.875" width="376.234375" height="5" rx="6" fill="rgb(41, 153, 109)"/>
+<text x="943.296875" y="435.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">43.6</text>
+<text x="970.546875" y="435.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="467.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">前 </text>
+<text x="35.171875" y="467.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">5</text>
+<text x="42.96875" y="467.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve"> 个</text>
+<rect x="69.140625" y="459.875" width="862.859375" height="5" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="69.140625" y="459.875" width="150.484375" height="5" rx="6" fill="rgb(41, 153, 109)"/>
+<text x="943.296875" y="467.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">17.4</text>
+<text x="970.546875" y="467.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">%</text>
+<text x="17" y="505.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">预期接受的草稿 Token 数（验证全部 5 个时）</text>
+<text x="936.28125" y="508.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="24px" font-weight="600" font-style="normal" xml:space="preserve">3.14</text>
+<text x="17" y="542.375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">简化概率模型，不包含额外生成 Token、验证成本及真实系统吞吐曲线。</text></svg>

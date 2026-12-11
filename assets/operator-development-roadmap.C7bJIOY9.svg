@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img"><title>图 33：模型架构创新驱动的高性能算子开发路线。</title><rect width="100%" height="100%" fill="white"/><rect x="0.5" y="0.5" width="999" height="519" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<rect x="13.5" y="13.5" width="973" height="91" rx="12" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="26" y="44" fill="rgb(37, 99, 235)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">第一阶段：Dense Transformer</text>
+<rect x="26" y="60" width="53.34375" height="32" rx="8" fill="rgba(37, 99, 235, 0.082)"/>
+<text x="34" y="80" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">GEMM</text>
+<rect x="83.34375" y="60" width="92.71875" height="32" rx="8" fill="rgba(37, 99, 235, 0.082)"/>
+<text x="91.34375" y="80" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">FlashAttention</text>
+<rect x="180.0625" y="60" width="72" height="32" rx="8" fill="rgba(37, 99, 235, 0.082)"/>
+<text x="188.0625" y="80" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">RMSNorm</text>
+<rect x="256.0625" y="60" width="60.015625" height="32" rx="8" fill="rgba(37, 99, 235, 0.082)"/>
+<text x="264.0625" y="80" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">SwiGLU</text>
+<rect x="320.078125" y="60" width="47.359375" height="32" rx="8" fill="rgba(37, 99, 235, 0.082)"/>
+<text x="328.078125" y="80" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">RoPE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" data-d-component="icon" style="color: var(--color-text-secondary); font-size: 16px;" x="492" y="113" color="rgb(85, 85, 85)"><path fill-rule="evenodd" d="M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z" clip-rule="evenodd"/></svg>
+<rect x="13.5" y="147.5" width="973" height="91" rx="12" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="26" y="178" fill="rgb(13, 148, 136)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">第二阶段：MoE Transformer</text>
+<rect x="26" y="194" width="103.375" height="32" rx="8" fill="rgba(13, 148, 136, 0.082)"/>
+<text x="34" y="214" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Grouped GEMM</text>
+<rect x="133.375" y="194" width="120.71875" height="32" rx="8" fill="rgba(13, 148, 136, 0.082)"/>
+<text x="141.375" y="214" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Dispatch / Combine</text>
+<rect x="258.09375" y="194" width="47.359375" height="32" rx="8" fill="rgba(13, 148, 136, 0.082)"/>
+<text x="266.09375" y="214" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Top-K</text>
+<rect x="309.453125" y="194" width="70.703125" height="32" rx="8" fill="rgba(13, 148, 136, 0.082)"/>
+<text x="317.453125" y="214" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">MegaMoE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" data-d-component="icon" style="color: var(--color-text-secondary); font-size: 16px;" x="492" y="247" color="rgb(85, 85, 85)"><path fill-rule="evenodd" d="M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z" clip-rule="evenodd"/></svg>
+<rect x="13.5" y="281.5" width="973" height="91" rx="12" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="26" y="312" fill="rgb(124, 58, 237)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">第三阶段：高效长上下文</text>
+<rect x="26" y="328" width="40.6875" height="32" rx="8" fill="rgba(124, 58, 237, 0.082)"/>
+<text x="34" y="348" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">MLA</text>
+<rect x="70.6875" y="328" width="75.359375" height="32" rx="8" fill="rgba(124, 58, 237, 0.082)"/>
+<text x="78.6875" y="348" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">DSA / QSA</text>
+<rect x="150.046875" y="328" width="75.359375" height="32" rx="8" fill="rgba(124, 58, 237, 0.082)"/>
+<text x="158.046875" y="348" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">CSA / HCA</text>
+<rect x="229.40625" y="328" width="77.34375" height="32" rx="8" fill="rgba(124, 58, 237, 0.082)"/>
+<text x="237.40625" y="348" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">GDN / KDA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" data-d-component="icon" style="color: var(--color-text-secondary); font-size: 16px;" x="492" y="381" color="rgb(85, 85, 85)"><path fill-rule="evenodd" d="M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z" clip-rule="evenodd"/></svg>
+<rect x="13.5" y="415.5" width="973" height="91" rx="12" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="26" y="446" fill="rgb(217, 119, 6)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">第四阶段：条件记忆与新型残差</text>
+<rect x="26" y="462" width="58.03125" height="32" rx="8" fill="rgba(217, 119, 6, 0.082)"/>
+<text x="34" y="482" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Engram</text>
+<rect x="88.03125" y="462" width="98.71875" height="32" rx="8" fill="rgba(217, 119, 6, 0.082)"/>
+<text x="96.03125" y="482" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">N-gram Lookup</text>
+<rect x="190.75" y="462" width="77.34375" height="32" rx="8" fill="rgba(217, 119, 6, 0.082)"/>
+<text x="198.75" y="482" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Mega-mHC</text>
+<rect x="272.09375" y="462" width="58.6875" height="32" rx="8" fill="rgba(217, 119, 6, 0.082)"/>
+<text x="280.09375" y="482" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">AttnRes</text>
+<rect x="334.78125" y="462" width="41.34375" height="32" rx="8" fill="rgba(217, 119, 6, 0.082)"/>
+<text x="342.78125" y="482" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">CED</text></svg>

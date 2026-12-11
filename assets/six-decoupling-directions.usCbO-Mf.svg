@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="613" viewBox="0 0 1000 613" role="img"><title>DeepSeek-V4.1 的六个解耦方向</title><rect width="100%" height="100%" fill="white"/><rect x="0.5" y="0.5" width="999" height="612" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="383.28125" y="31" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">DeepSeek-V4.1 的六个解耦方向</text>
+<rect x="13" y="55" width="30" height="30" rx="8" fill="rgb(249, 249, 249)"/>
+<text x="23.546875" y="75" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">1</text>
+<text x="55" y="73" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">参数与计算解耦</text>
+<text x="906.28125" y="67" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">DeepSeekMoE</text>
+<text x="55" y="100" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">模型参数可以很大，但每个 Token 只激活部分专家。</text>
+<rect x="13" y="121" width="974" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<rect x="13" y="154" width="30" height="30" rx="8" fill="rgb(249, 249, 249)"/>
+<text x="23.546875" y="174" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">2</text>
+<text x="55" y="172" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">记忆与计算解耦</text>
+<text x="944.96875" y="166" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">Engram</text>
+<text x="55" y="199" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">常见局部模式通过查表获取，复杂推理交给神经网络。</text>
+<rect x="13" y="220" width="974" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<rect x="13" y="253" width="30" height="30" rx="8" fill="rgb(249, 249, 249)"/>
+<text x="23.546875" y="273" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">3</text>
+<text x="55" y="271" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">输入与输出计算解耦</text>
+<text x="961.65625" y="265" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">CED</text>
+<text x="55" y="298" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">输入编码使用较浅网络，输出生成使用完整网络。</text>
+<rect x="13" y="319" width="974" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<rect x="13" y="352" width="30" height="30" rx="8" fill="rgb(249, 249, 249)"/>
+<text x="23.546875" y="372" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">4</text>
+<text x="55" y="370" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">注意力与缓存解耦</text>
+<text x="955.640625" y="364" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">CSA2</text>
+<text x="55" y="397" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">不同层拥有独立 Query，但可以共享 KV 和稀疏索引。</text>
+<rect x="13" y="418" width="974" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<rect x="13" y="451" width="30" height="30" rx="8" fill="rgb(249, 249, 249)"/>
+<text x="23.546875" y="471" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">5</text>
+<text x="55" y="469" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">存储与重计算解耦</text>
+<text x="868.703125" y="463" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">SWA Bounded Replay</text>
+<text x="55" y="496" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">长期保存全局信息，局部状态按需恢复。</text>
+<rect x="13" y="517" width="974" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<rect x="13" y="550" width="30" height="30" rx="8" fill="rgb(249, 249, 249)"/>
+<text x="23.546875" y="570" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">6</text>
+<text x="55" y="568" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">生成与验证解耦</text>
+<text x="946.984375" y="562" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">DSpark</text>
+<text x="55" y="595" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">轻量模型提出多个草稿，主模型进行高效验证。</text></svg>

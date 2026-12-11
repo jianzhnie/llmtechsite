@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="539.5625" viewBox="0 0 1000 539.5625" role="img"><title>Attention 理论计算规模对比</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="539.5625" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="538.5625" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">Attention 理论计算规模对比</text>
+<text x="17" y="70" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">序列长度</text>
+<rect x="130" y="89" width="65" height="32" rx="9999" fill="rgb(249, 249, 249)"/>
+<text x="32.953125" y="109" fill="rgb(143, 143, 143)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">8K</text>
+<text x="81.546875" y="109" fill="rgb(143, 143, 143)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">32K</text>
+<text x="136.8125" y="109" fill="rgb(32, 33, 36)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">128K</text>
+<text x="198.75" y="109" fill="rgb(143, 143, 143)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">1M</text>
+<text x="17" y="150" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">每个 Query 最多访问的历史位置</text>
+<rect x="75" y="169" width="50" height="32" rx="9999" fill="rgb(249, 249, 249)"/>
+<text x="32.953125" y="189" fill="rgb(143, 143, 143)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">512</text>
+<text x="86.890625" y="189" fill="rgb(32, 33, 36)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">2K</text>
+<text x="135.484375" y="189" fill="rgb(143, 143, 143)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">4K</text>
+<text x="17" y="229" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Full Causal Attention</text>
+<text x="17" y="254.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="20px" font-weight="600" font-style="normal" xml:space="preserve">8.59B</text>
+<text x="17" y="291.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Query-Key 关联数</text>
+<text x="506" y="229" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">有限范围 Attention</text>
+<text x="506" y="254.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="20px" font-weight="600" font-style="normal" xml:space="preserve">266.34M</text>
+<text x="506" y="291.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Query-Key 关联数</text>
+<rect x="17" y="307.375" width="966" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<text x="17" y="351.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">Full Attention</text>
+<text x="927.71875" y="351.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">100.00%</text>
+<rect x="17" y="368.375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="368.375" width="966" height="20" rx="6" fill="rgb(37, 99, 235)"/>
+<text x="17" y="415.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">有限范围 Attention</text>
+<text x="943.296875" y="415.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">3.10%</text>
+<rect x="17" y="432.375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="432.375" width="29.9375" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="483.28125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">理论关联数量比值</text>
+<text x="932.375" y="485.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="20px" font-weight="600" font-style="normal" xml:space="preserve">32.3</text>
+<text x="971.3125" y="485.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="20px" font-weight="600" font-style="normal" xml:space="preserve">×</text>
+<text x="17" y="518.375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">仅比较 Attention 中的理论关联数量，忽略 Head 维度、稀疏索引、压缩、通信和 Kernel 利用率，不代表实际端到端加速倍数。</text></svg>

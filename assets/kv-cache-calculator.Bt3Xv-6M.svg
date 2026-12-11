@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="454.375" viewBox="0 0 1000 454.375" role="img"><title>KV Cache 显存对比计算器</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="454.375" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="453.375" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">KV Cache 显存对比计算器</text>
+<text x="17" y="69" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">假设 Q Head = 32，Head Dim = 128，Batch Size = 1。</text>
+<text x="17" y="100.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">上下文长度</text>
+<text x="35.609375" y="131.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">32K</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="11" height="6" viewBox="0 0 16 9" fill="currentColor" class="W3Wtt4f9 i2WmSuwS" x="468.390625" y="124.1875" color="rgb(85, 85, 85)"><path fill-rule="evenodd" clip-rule="evenodd" d="M0.292893 0.292893C0.683418 -0.0976311 1.31658 -0.0976311 1.70711 0.292893L8 6.58579L14.2929 0.292894C14.6834 -0.0976305 15.3166 -0.0976304 15.7071 0.292894C16.0976 0.683418 16.0976 1.31658 15.7071 1.70711L8.70711 8.70711C8.31658 9.09763 7.68342 9.09763 7.29289 8.70711L0.292893 1.70711C-0.0976311 1.31658 -0.0976311 0.683417 0.292893 0.292893Z"/></svg>
+<text x="504" y="100.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">模型层数</text>
+<text x="522.609375" y="131.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">32 层</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="11" height="6" viewBox="0 0 16 9" fill="currentColor" class="W3Wtt4f9 i2WmSuwS" x="955.390625" y="124.1875" color="rgb(85, 85, 85)"><path fill-rule="evenodd" clip-rule="evenodd" d="M0.292893 0.292893C0.683418 -0.0976311 1.31658 -0.0976311 1.70711 0.292893L8 6.58579L14.2929 0.292894C14.6834 -0.0976305 15.3166 -0.0976304 15.7071 0.292894C16.0976 0.683418 16.0976 1.31658 15.7071 1.70711L8.70711 8.70711C8.31658 9.09763 7.68342 9.09763 7.29289 8.70711L0.292893 1.70711C-0.0976311 1.31658 -0.0976311 0.683417 0.292893 0.292893Z"/></svg>
+<text x="17" y="174.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">KV Cache 数据类型</text>
+<rect x="17" y="193.1875" width="109" height="32" rx="9999" fill="rgb(249, 249, 249)"/>
+<text x="32.953125" y="213.1875" fill="rgb(32, 33, 36)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">BF16 / FP16</text>
+<text x="134.234375" y="213.1875" fill="rgb(143, 143, 143)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="500" font-style="normal" xml:space="preserve">FP8 / INT8</text>
+<text x="17" y="257.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">MHA</text>
+<text x="61.4375" y="253.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">32 KV Heads</text>
+<text x="911.84375" y="257.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">16.00 GiB</text>
+<rect x="17" y="269.1875" width="966" height="18" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="269.1875" width="966" height="18" rx="6" fill="rgb(37, 99, 235)"/>
+<text x="17" y="317.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">GQA</text>
+<text x="61.453125" y="313.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">8 KV Heads</text>
+<text x="920.734375" y="317.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">4.00 GiB</text>
+<rect x="17" y="329.1875" width="966" height="18" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="329.1875" width="241.5" height="18" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="377.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">MQA</text>
+<text x="62.328125" y="373.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">1 KV Heads</text>
+<text x="920.734375" y="377.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">0.50 GiB</text>
+<rect x="17" y="389.1875" width="966" height="18" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="389.1875" width="30.1875" height="18" rx="6" fill="rgb(217, 119, 6)"/>
+<text x="17" y="433.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">仅计算理想 KV Cache 数据容量，不包括模型权重、量化元数据、显存碎片、并行切分和临时工作区。</text></svg>

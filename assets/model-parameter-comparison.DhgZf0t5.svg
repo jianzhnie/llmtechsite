@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="715.6875" viewBox="0 0 1000 715.6875" role="img"><title>代表性模型总参数与激活参数</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="715.6875" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="714.6875" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">代表性模型总参数与激活参数</text>
+<rect x="17" y="59.09375" width="10" height="10" rx="6" fill="rgb(148, 163, 184)"/>
+<text x="35" y="69" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">总参数量</text>
+<rect x="100.125" y="59.09375" width="10" height="10" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="118.125" y="69" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活参数量</text>
+<text x="17" y="100.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">Llama 3 70B</text>
+<text x="921.5" y="100.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">70B / 70B</text>
+<rect x="17" y="109.1875" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="109.1875" width="65.015625" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="109.1875" width="65.015625" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="147.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 100.0%</text>
+<text x="17" y="178.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">Mixtral 8×7B</text>
+<text x="898.15625" y="178.375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">46.7B / 12.9B</text>
+<rect x="17" y="187.375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="187.375" width="43.375" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="187.375" width="11.96875" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="225.375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 27.6%</text>
+<text x="17" y="256.5625" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">Qwen3-235B-A22B</text>
+<text x="913.71875" y="256.5625" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">235B / 22B</text>
+<rect x="17" y="265.5625" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="265.5625" width="218.265625" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="265.5625" width="20.421875" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="303.5625" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 9.4%</text>
+<text x="17" y="334.75" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">DeepSeek-V3</text>
+<text x="913.71875" y="334.75" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">671B / 37B</text>
+<rect x="17" y="343.75" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="343.75" width="623.25" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="343.75" width="34.359375" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="381.75" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 5.5%</text>
+<text x="17" y="412.9375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">Kimi K2</text>
+<text x="905.9375" y="412.9375" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">1040B / 32B</text>
+<rect x="17" y="421.9375" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="421.9375" width="966" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="421.9375" width="29.71875" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="459.9375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 3.1%</text>
+<text x="17" y="491.125" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">Qwen3-Next-80B-A3B</text>
+<text x="929.296875" y="491.125" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">80B / 3B</text>
+<rect x="17" y="500.125" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="500.125" width="74.296875" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="500.125" width="2.78125" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="538.125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 3.8%</text>
+<text x="17" y="569.3125" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">DeepSeek-V4-Flash</text>
+<text x="913.71875" y="569.3125" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">284B / 13B</text>
+<rect x="17" y="578.3125" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="578.3125" width="263.78125" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="578.3125" width="12.0625" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="616.3125" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 4.6%</text>
+<text x="17" y="647.5" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="500" font-style="normal" xml:space="preserve">DeepSeek-V4.1-Flash</text>
+<text x="913.71875" y="647.5" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">552B / 16B</text>
+<rect x="17" y="656.5" width="966" height="20" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="656.5" width="512.71875" height="20" rx="6" fill="rgb(148, 163, 184)"/>
+<rect x="17" y="656.5" width="14.859375" height="20" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="17" y="694.5" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">激活比例 2.9%</text></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240.1875" viewBox="0 0 1000 240.1875" role="img"><title>图 10：QB 通过迭代调整路由偏置逼近均衡负载，而不是强制任意一个 Batch 都完全均衡。</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="240.1875" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="239.1875" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">专家负载均衡示例</text>
+<text x="17" y="69" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">假设 8 个 Token、4 个专家，每 Token 选择 1 个专家。</text>
+<text x="17" y="103.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">调整前</text>
+<text x="17" y="134.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E1</text>
+<rect x="38.125" y="119.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="38.125" y="119.6875" width="444.078125" height="19" rx="6" fill="rgb(217, 119, 6)"/>
+<text x="486.203125" y="134.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">4</text>
+<text x="17" y="162.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E2</text>
+<rect x="38.125" y="147.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="38.125" y="147.6875" width="333.046875" height="19" rx="6" fill="rgb(217, 119, 6)"/>
+<text x="486.203125" y="162.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">3</text>
+<text x="17" y="190.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E3</text>
+<rect x="38.125" y="175.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="38.125" y="175.6875" width="111.015625" height="19" rx="6" fill="rgb(100, 116, 139)"/>
+<text x="486.203125" y="190.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">1</text>
+<text x="17" y="218.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E4</text>
+<rect x="38.125" y="203.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<text x="486.203125" y="218.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">0</text>
+<text x="506" y="103.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">理想均衡目标</text>
+<text x="506" y="134.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E1</text>
+<rect x="527.125" y="119.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="527.125" y="119.6875" width="222.03125" height="19" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="975.203125" y="134.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">2</text>
+<text x="506" y="162.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E2</text>
+<rect x="527.125" y="147.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="527.125" y="147.6875" width="222.03125" height="19" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="975.203125" y="162.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">2</text>
+<text x="506" y="190.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E3</text>
+<rect x="527.125" y="175.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="527.125" y="175.6875" width="222.03125" height="19" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="975.203125" y="190.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">2</text>
+<text x="506" y="218.09375" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">E4</text>
+<rect x="527.125" y="203.6875" width="444.078125" height="19" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="527.125" y="203.6875" width="222.03125" height="19" rx="6" fill="rgb(13, 148, 136)"/>
+<text x="975.203125" y="218.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">2</text></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="356.375" viewBox="0 0 1000 356.375" role="img"><title>MSA2 相对于 MSA 的 Attention Kernel 吞吐</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="356.375" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="355.375" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">MSA2 相对于 MSA 的 Attention Kernel 吞吐</text>
+<text x="17" y="65" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">MSA = 1.0×，数值越大越好</text>
+<text x="17" y="95.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">BF16 Forward</text>
+<text x="942.515625" y="95.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">3.98</text>
+<text x="973.65625" y="95.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">×</text>
+<rect x="17" y="107.1875" width="966" height="23" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="107.1875" width="480.578125" height="23" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="156.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">BF16 Backward</text>
+<text x="942.515625" y="156.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">1.54</text>
+<text x="973.65625" y="156.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">×</text>
+<rect x="17" y="168.1875" width="966" height="23" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="168.1875" width="185.953125" height="23" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="217.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">FP8 Prefill</text>
+<text x="942.515625" y="217.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">4.48</text>
+<text x="973.65625" y="217.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">×</text>
+<rect x="17" y="229.1875" width="966" height="23" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="229.1875" width="540.953125" height="23" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="278.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">FP8 Decode</text>
+<text x="942.515625" y="278.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">8.00</text>
+<text x="973.65625" y="278.1875" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="500" font-style="normal" xml:space="preserve">×</text>
+<rect x="17" y="290.1875" width="966" height="23" rx="6" fill="rgb(249, 249, 249)"/>
+<rect x="17" y="290.1875" width="966" height="23" rx="6" fill="rgb(57, 117, 181)"/>
+<text x="17" y="335.1875" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">来源：MiniMax-M4 技术报告 Figure 6。测试仅覆盖 Attention Kernel，不包含 Indexer 与 Top-K。</text></svg>

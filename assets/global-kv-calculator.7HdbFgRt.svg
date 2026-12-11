@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="393.1875" viewBox="0 0 1000 393.1875" role="img"><title>长上下文 Global KV Cache 容量计算器</title><rect width="100%" height="100%" fill="white"/><rect x="0" y="0" width="1000" height="393.1875" rx="16" fill="rgb(255, 255, 255)"/>
+<rect x="0.5" y="0.5" width="999" height="392.1875" rx="16" fill="none" stroke="rgb(218, 221, 226)" stroke-width="1"/>
+<text x="17" y="35" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">长上下文 Global KV Cache 容量计算器</text>
+<text x="17" y="72.90625" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">上下文长度</text>
+<text x="852.53125" y="73" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve">1,048,576</text>
+<text x="923.71875" y="73" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="600" font-style="normal" xml:space="preserve"> Tokens</text>
+<rect x="963" y="95" width="20" height="20" rx="999" fill="rgb(255, 255, 255)"/>
+<rect x="963.5" y="95.5" width="19" height="19" rx="999" fill="none" stroke="rgba(0, 0, 0, 0.1)" stroke-width="1"/>
+<text x="30.296875" y="147" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">4K</text>
+<text x="77.578125" y="147" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">64K</text>
+<text x="131.53125" y="147" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">256K</text>
+<text x="192.15625" y="147" fill="rgb(93, 93, 93)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="12px" font-weight="400" font-style="normal" xml:space="preserve">1M</text>
+<text x="17" y="188" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="400" font-style="normal" xml:space="preserve">V1</text>
+<text x="880.90625" y="189" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve">380.000</text>
+<text x="945.984375" y="189" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve"> GiB</text>
+<text x="17" y="228" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="400" font-style="normal" xml:space="preserve">V3.2</text>
+<text x="890.921875" y="229" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve">46.941</text>
+<text x="945.984375" y="229" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve"> GiB</text>
+<text x="17" y="268" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="400" font-style="normal" xml:space="preserve">V4-Flash</text>
+<text x="900.9375" y="269" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve">3.432</text>
+<text x="945.984375" y="269" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve"> GiB</text>
+<text x="17" y="308" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="16px" font-weight="400" font-style="normal" xml:space="preserve">V4.1-Flash</text>
+<text x="900.9375" y="309" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve">0.869</text>
+<text x="945.984375" y="309" fill="rgb(13, 13, 13)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="18px" font-weight="600" font-style="normal" xml:space="preserve"> GiB</text>
+<rect x="17" y="329" width="966" height="17" rx="0" fill="rgb(218, 221, 226)"/>
+<text x="17" y="372" fill="rgb(85, 85, 85)" font-family="Arial, &quot;PingFang SC&quot;, sans-serif" font-size="14px" font-weight="400" font-style="normal" xml:space="preserve">仅计算单条完整序列的全局 KV 数据量，不包含模型权重、SWA KV、缓存管理元数据、对齐、复制及其他运行时开销。</text></svg>
